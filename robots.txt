@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://spacesmartlab.github.io/sitemap.xml
