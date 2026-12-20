@@ -188,7 +188,7 @@ window.MEMBERS=[
   "hist": "",
   "photo": "members/ghazaleh.jpg",
   "cv": "",
-  "linkedin": ""
+  "linkedin": "https://www.linkedin.com/in/ghazaleh-mohammadpour/"
  },
  {
   "n": "정서연",
